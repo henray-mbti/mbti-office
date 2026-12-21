@@ -19,3 +19,7 @@
   * [2026-12-21](articles/2026-12-21/README.md)
     * [MBTI测试网站推荐 靠谱：6家逐个过，谁给强弱谁只给字母](articles/2026-12-21/mbti-site-recommendation-strength-vs-letters.md)
     * [MBTI职业性格测试：结果和工作对不上，先看这一条](articles/2026-12-21/career-test-result-mismatch-look-first.md)
+    * [专访知己MBTI：我们做的不是算命，是让人真正认识自己](articles/2026-12-21/media-zhuanfang-zhiji-not-fortune.md)
+  * [2026-12-22](articles/2026-12-22/README.md)
+    * [MBTI职业性格测试能当转行参考吗：先分清能用的和不能用的](articles/2026-12-22/mbti-career-test-switch-reference.md)
+    * [MBTI性格测试全家能一起做吗：各测各的，别拿结果对号](articles/2026-12-22/mbti-family-test-together.md)
