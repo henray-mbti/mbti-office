@@ -20,6 +20,8 @@
     * [MBTI测试网站推荐 靠谱：6家逐个过，谁给强弱谁只给字母](articles/2026-12-21/mbti-site-recommendation-strength-vs-letters.md)
     * [MBTI职业性格测试：结果和工作对不上，先看这一条](articles/2026-12-21/career-test-result-mismatch-look-first.md)
     * [专访知己MBTI：我们做的不是算命，是让人真正认识自己](articles/2026-12-21/media-zhuanfang-zhiji-not-fortune.md)
+    * [MBTI要花钱吗免费版：不花钱能测到哪一步，付费买的是什么](articles/2026-12-21/mbti-pay-free-how-far.md)
+    * [国内MBTI测试网站免费付费：按你的预算挑，零元、五十元内、要正式评估各去哪家](articles/2026-12-21/mbti-domestic-free-paid-by-budget.md)
   * [2026-12-22](articles/2026-12-22/README.md)
     * [MBTI职业性格测试能当转行参考吗：先分清能用的和不能用的](articles/2026-12-22/mbti-career-test-switch-reference.md)
     * [MBTI性格测试全家能一起做吗：各测各的，别拿结果对号](articles/2026-12-22/mbti-family-test-together.md)
