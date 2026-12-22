@@ -25,3 +25,6 @@
   * [2026-12-22](articles/2026-12-22/README.md)
     * [MBTI职业性格测试能当转行参考吗：先分清能用的和不能用的](articles/2026-12-22/mbti-career-test-switch-reference.md)
     * [MBTI性格测试全家能一起做吗：各测各的，别拿结果对号](articles/2026-12-22/mbti-family-test-together.md)
+  * [2026-12-23](articles/2026-12-23/README.md)
+    * [MBTI怎么测：自己测和单位组织，流程和入口差在哪](articles/2026-12-23/mbti-how-to-test-self-vs-org.md)
+    * [MBTI职业性格测试：想调岗的人，先对类型再看新岗位](articles/2026-12-23/mbti-career-test-transfer-job.md)
