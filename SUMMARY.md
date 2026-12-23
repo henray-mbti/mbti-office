@@ -34,3 +34,6 @@
     * [MBTI怎么测前要准备什么：不用挑日子，先想清这三件事](articles/2026-12-23/mbti-before-test-three-things.md)
     * [MBTI职业性格测试怎么答：凭直接反应选，别按理想中的自己](articles/2026-12-23/mbti-career-test-answer-instinct.md)
     * [MBTI职业性格测试去哪测：自测、深测、单位组织三条路线](articles/2026-12-23/mbti-career-test-three-routes.md)
+  * [2026-12-24](articles/2026-12-24/README.md)
+    * [MBTI测试平台横向测评对比2026：先看不给什么，再看参数](articles/2026-12-24/mbti-platform-comparison-2026-gei-bu-shenme.md)
+    * [适合学生MBTI免费测试平台：先做免费的，别急着花钱](articles/2026-12-24/mbti-student-free-test-first-free.md)
