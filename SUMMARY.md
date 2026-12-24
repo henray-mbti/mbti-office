@@ -41,3 +41,6 @@
     * [心理学认可MBTI自测工具：认可的是方法，不是某个网站](articles/2026-12-24/mbti-psychology-validated-self-test-tools.md)
     * [MBTI职业性格测试93题：入口在哪，对求职有什么用](articles/2026-12-24/mbti-93ti-career-test-job-hunting.md)
     * [MBTI性格测试：哪些人适合测，哪些人先别急着测](articles/2026-12-24/mbti-personality-test-who-should-take.md)
+  * [2026-12-25](articles/2026-12-25/README.md)
+    * [无付费套路MBTI测试小程序：做题前先看它要不要你关注](articles/2026-12-25/mbti-no-fee-traps-miniprogram.md)
+    * [公众号免费MBTI人格测评H5：先别转发，看它要不要授权](articles/2026-12-25/mbti-gzh-h5-authorization-first.md)
