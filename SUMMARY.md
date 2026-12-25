@@ -46,3 +46,6 @@
     * [公众号免费MBTI人格测评H5：先别转发，看它要不要授权](articles/2026-12-25/mbti-gzh-h5-authorization-first.md)
     * [MBTI怎么测：8步从选入口到看懂报告，一步都别省](articles/2026-12-25/mbti-how-to-test-8-steps.md)
     * [MBTI职业性格测试：还没工作的人，先测类型还是先看岗位](articles/2026-12-25/mbti-career-test-first-type-or-job.md)
+  * [2026-12-26](articles/2026-12-26/README.md)
+    * [中文版MBTI性格测试：和英文原版差在哪，一次说清](articles/2026-12-26/mbti-chinese-version-vs-english.md)
+    * [MBTI怎么测：字母后面的A和T，是什么哪来的](articles/2026-12-26/mbti-at-suffix-explained.md)
