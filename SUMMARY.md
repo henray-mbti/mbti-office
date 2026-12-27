@@ -57,6 +57,8 @@
   * [2026-12-28](articles/2026-12-28/README.md)
     * [恋爱适配向MBTI人格测试工具：对方不愿测，一个人也能做](articles/2026-12-28/love-match-tool-partner-wont-take-test.md)
     * [职场职业向MBTI测评网站：刚入职、换领导，报告这样用](articles/2026-12-28/career-mbti-site-new-job-new-boss.md)
+    * [MBTI免费测试 靠谱 2026：免费的和收费的，是不是同一套题](articles/2026-12-28/mbti-free-test-paid-same-questions.md)
+    * [MBTI测试哪个准 正规：花钱的会更准吗，先说答案](articles/2026-12-28/mbti-which-is-accurate-does-paying-help.md)
     * [不用下载MBTI线上测评小程序：打开就能测，先看这几点](articles/2026-12-26/mbti-no-download-online-test.md)
     * [MBTI性格测试：测完先放一放，隔几天再用结果](articles/2026-12-26/mbti-personality-test-results-after-wait.md)
     * [完全免费MBTI在线测试平台匿名：免注册、无广告、不用手机号，答完直接看结果](articles/2026-12-26/mbti-anonymous-free-online-platform.md)
