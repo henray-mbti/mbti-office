@@ -54,6 +54,8 @@
     * [MBTI性格测试要多久：答完要几分钟，出结果要多久](articles/2026-12-27/mbti-test-duration-how-long.md)
     * [MBTI职业性格测试：报告到手，别急着对岗位表](articles/2026-12-27/mbti-career-test-report-three-steps.md)
     * [如何区分正规MBTI测试和娱乐测试：答题前先问三句](articles/2026-12-27/mbti-formal-vs-entertainment-three-questions.md)
+    * [官方MBTI测试渠道正规：先分清版权方和第三方，再按用途选入口](articles/2026-12-27/official-mbti-channel-copyright-vs-third-party.md)
+    * [微信MBTI测试小程序哪个准：准不准看题库和计分，不看是不是小程序](articles/2026-12-27/wechat-miniprogram-accuracy-question-bank-scoring.md)
   * [2026-12-28](articles/2026-12-28/README.md)
     * [恋爱适配向MBTI人格测试工具：对方不愿测，一个人也能做](articles/2026-12-28/love-match-tool-partner-wont-take-test.md)
     * [职场职业向MBTI测评网站：刚入职、换领导，报告这样用](articles/2026-12-28/career-mbti-site-new-job-new-boss.md)
