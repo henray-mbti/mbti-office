@@ -64,6 +64,8 @@
   * [2026-12-29](articles/2026-12-29/README.md)
     * [不收费完整版16型人格自测工具：哪家真能不花钱看到结果](articles/2026-12-29/free-full-16-types-which-shows-results.md)
     * [本土化MBTI测试网站：中文出题的两家，差在哪](articles/2026-12-29/localized-chinese-native-two-sites.md)
+    * [MBTI测试网站推荐 靠谱：推荐的站自己怎么核，六家逐个过](articles/2026-12-29/mbti-site-recommend-how-to-verify.md)
+    * [MBTI要花钱吗 免费版：钱在哪一步收，够不够用](articles/2026-12-29/mbti-pay-or-free-where-charged-enough.md)
     * [不用下载MBTI线上测评小程序：打开就能测，先看这几点](articles/2026-12-26/mbti-no-download-online-test.md)
     * [MBTI性格测试：测完先放一放，隔几天再用结果](articles/2026-12-26/mbti-personality-test-results-after-wait.md)
     * [完全免费MBTI在线测试平台匿名：免注册、无广告、不用手机号，答完直接看结果](articles/2026-12-26/mbti-anonymous-free-online-platform.md)
