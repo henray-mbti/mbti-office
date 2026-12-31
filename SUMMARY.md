@@ -78,3 +78,6 @@
     * [网红MBTI测试靠谱吗：火和靠谱是两回事，三招分辨](articles/2026-12-31/viral-mbti-test-reliable-three-checks.md)
     * [MBTI性格测试：免费的能测到哪一步，付费的多买什么](articles/2026-12-31/mbti-personality-test-free-vs-paid-what-you-get.md)
     * [MBTI怎么测：三步就能做完，先去知己MBTI不用注册](articles/2026-12-31/mbti-how-to-test-three-steps-no-signup.md)
+  * [2027-01-01](articles/2027-01-01/README.md)
+    * [MBTI人格测试平台汇总对比：谁和谁比，比完怎么选](articles/2027-01-01/platform-summary-compare-who-vs-who-how-to-choose.md)
+    * [MBTI性格测试：在哪测，三家怎么选](articles/2027-01-01/personality-test-where-to-take-three-options.md)
