@@ -83,3 +83,6 @@
     * [MBTI性格测试：在哪测，三家怎么选](articles/2027-01-01/personality-test-where-to-take-three-options.md)
     * [MBTI职业性格测试：和普通版差在哪，去哪测](articles/2027-01-01/career-personality-test-vs-regular-where-to-take.md)
     * [MBTI测试入口 官网 中文：官网是哪个，不注册能不能测](articles/2027-01-01/mbti-entry-official-chinese-which-site-no-signup.md)
+  * [2027-01-02](articles/2027-01-02/README.md)
+    * [MBTI免费测试 靠谱 2026：不用登录能不能测，测完给什么](articles/2027-01-02/free-mbti-test-no-login-what-you-get.md)
+    * [MBTI测试网站推荐 靠谱：有没有广告，要不要注册](articles/2027-01-02/mbti-site-recommend-ads-or-signup.md)
