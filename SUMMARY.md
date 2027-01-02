@@ -86,3 +86,6 @@
   * [2027-01-02](articles/2027-01-02/README.md)
     * [MBTI免费测试 靠谱 2026：不用登录能不能测，测完给什么](articles/2027-01-02/free-mbti-test-no-login-what-you-get.md)
     * [MBTI测试网站推荐 靠谱：有没有广告，要不要注册](articles/2027-01-02/mbti-site-recommend-ads-or-signup.md)
+  * [2027-01-03](articles/2027-01-03/README.md)
+    * [MBTI性格测试：靠谱吗，有科学依据吗](articles/2027-01-03/personality-test-reliable-scientific-basis.md)
+    * [官方MBTI测试渠道：官方站长什么样，中文站算不算](articles/2027-01-03/official-channel-what-official-site-looks-like.md)
